@@ -1,0 +1,303 @@
+/* Riverbend Yoga Studio - Touchstone 3 Stylesheet
+   Color Palette (4 main colors):
+   - Deep Sage / Studio Teal: #1F4E46
+   - Warm Sand / Cream: #F7F4EE
+   - Soft Clay / Gold Accent: #C9974C
+   - Charcoal Ink: #222927
+   Typography: 2 font families (Georgia serif headings, system sans-serif body)
+*/
+
+:root {
+  --primary: #1F4E46;
+  --surface: #F7F4EE;
+  --card-bg: #FFFFFF;
+  --accent: #C9974C;
+  --ink: #222927;
+  --muted: #4A5854;
+  --border: #D5D0C5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--ink);
+  background-color: var(--surface);
+}
+
+img,
+picture,
+video,
+audio {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* Header & Navigation (Mobile-First Flexbox) */
+.site-header {
+  background-color: var(--primary);
+  color: #FFFFFF;
+  border-bottom: 4px solid var(--accent);
+}
+
+.header-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: #FFFFFF;
+}
+
+.brand-logo {
+  height: 48px;
+  width: auto;
+  border-radius: 6px;
+  background-color: #FFFFFF;
+  padding: 2px;
+}
+
+.brand-name {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.site-nav a {
+  color: #FFFFFF;
+  text-decoration: none;
+  padding: 0.45rem 0.85rem;
+  border-radius: 4px;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible,
+.site-nav a[aria-current="page"] {
+  background-color: var(--accent);
+  color: var(--ink);
+  border-color: #FFFFFF;
+}
+
+/* Headings & Sections */
+main {
+  padding: 2rem 0 3rem;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--primary);
+  line-height: 1.25;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.hero {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border);
+  border-left: 6px solid var(--primary);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.section-block {
+  margin-bottom: 2rem;
+}
+
+/* Flexbox Cards & Layout */
+.card-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.25rem;
+  flex: 1 1 0;
+}
+
+.figure-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+
+.figure-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+figcaption {
+  margin-top: 0.65rem;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+/* Schedule & Pricing Lists */
+.info-list {
+  padding-left: 1.25rem;
+  margin: 0.5rem 0 0;
+}
+
+.info-list li {
+  margin-bottom: 0.4rem;
+}
+
+/* Accessible Form Styling */
+fieldset {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+legend {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: var(--primary);
+  padding: 0 0.5rem;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+}
+
+label {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.65rem 0.75rem;
+  border: 1.5px solid var(--primary);
+  border-radius: 4px;
+  background-color: #FFFFFF;
+  color: var(--ink);
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.btn-submit {
+  background-color: var(--primary);
+  color: #FFFFFF;
+  border: 2px solid var(--primary);
+  border-radius: 6px;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-submit:hover,
+.btn-submit:focus-visible {
+  background-color: var(--accent);
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+/* Footer */
+.site-footer {
+  background-color: var(--primary);
+  color: #FFFFFF;
+  padding: 1.5rem 0;
+  border-top: 4px solid var(--accent);
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.site-footer a {
+  color: #FFFFFF;
+}
+
+/* Desktop / Tablet Media Query */
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .card-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .card {
+    flex: 1 1 300px;
+  }
+
+  .footer-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  h1 {
+    font-size: 2.4rem;
+  }
+}
